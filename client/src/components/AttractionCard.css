@@ -1,0 +1,156 @@
+.attraction-card {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.attraction-image-container {
+  flex: 0 0 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.attraction-main-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.attraction-small-images {
+  display: flex;
+  gap: 5px;
+}
+
+.attraction-small-image {
+  width: calc((100% - 10px) / 3);
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.attraction-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.attraction-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  line-height: 1.3;
+}
+
+.attraction-title:hover {
+  color: #4a90e2;
+  text-decoration: underline;
+}
+
+.attraction-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+  margin: 0;
+}
+
+.attraction-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tags-label {
+  font-weight: bold;
+  color: #333;
+}
+
+.tag {
+  padding: 4px 12px;
+  background-color: #f0f0f0;
+  border-radius: 15px;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+.tag:hover {
+  background-color: #4a90e2;
+  color: white;
+  text-decoration: none;
+}
+
+.attraction-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.read-more-link {
+  color: #4a90e2;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.read-more-link:hover {
+  color: #357abd;
+}
+
+.copy-link-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: #e3f2fd;
+  color: #1976d2;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.copy-link-btn:hover {
+  background-color: #bbdefb;
+}
+
+.copy-link-btn.copied {
+  background-color: #4caf50;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .attraction-card {
+    flex-direction: column;
+    padding: 15px;
+  }
+  
+  .attraction-image-container {
+    flex: none;
+  }
+  
+  .attraction-title {
+    font-size: 20px;
+  }
+  
+  .attraction-description {
+    font-size: 14px;
+  }
+}
