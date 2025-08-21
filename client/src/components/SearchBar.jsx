@@ -23,12 +23,13 @@ const SearchBar = ({ onSearch, searchKeywords, setSearchKeywords }) => {
       <form onSubmit={handleSubmit}>
         <input
           type="text"
-          placeholder="ค้นหาที่เที่ยว..."
+          placeholder="ค้นหาที่เกี่ยว"
           value={inputValue}
           onChange={handleInputChange}
           className="search-input"
         />
       </form>
+      <div className="search-hint">หาที่เกี่ยวแล้วไปกัน ...</div>
     </div>
   );
 };

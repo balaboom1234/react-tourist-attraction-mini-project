@@ -2,9 +2,10 @@
   display: flex;
   gap: 20px;
   padding: 20px;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
   border-bottom: 1px solid #e0e0e0;
   background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .attraction-image-container {
@@ -95,22 +96,19 @@
   display: flex;
   align-items: center;
   gap: 15px;
-  margin-top: auto;
+  margin-top: 10px;
 }
 
-.read-more-btn {
-  padding: 8px 20px;
-  background-color: #4a90e2;
-  color: white;
-  border: none;
-  border-radius: 20px;
+.read-more-link {
+  color: #4a90e2;
+  text-decoration: underline;
   cursor: pointer;
   font-size: 14px;
-  transition: background-color 0.3s ease;
+  transition: color 0.3s ease;
 }
 
-.read-more-btn:hover {
-  background-color: #357abd;
+.read-more-link:hover {
+  color: #357abd;
 }
 
 .copy-link-btn {

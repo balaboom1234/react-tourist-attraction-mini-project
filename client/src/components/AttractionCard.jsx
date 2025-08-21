@@ -69,7 +69,7 @@ const AttractionCard = ({ attraction, onTagClick }) => {
         </p>
         
         <div className="attraction-tags">
-          <span className="tags-label">หมวด:</span>
+          <span className="tags-label">หมวด</span>
           {attraction.tags.map((tag, index) => (
             <span 
               key={index}
@@ -82,12 +82,12 @@ const AttractionCard = ({ attraction, onTagClick }) => {
         </div>
         
         <div className="attraction-actions">
-          <button 
-            className="read-more-btn"
+          <span 
+            className="read-more-link"
             onClick={() => handleReadMore(attraction.url)}
           >
             อ่านต่อ
-          </button>
+          </span>
           
           <button 
             className={`copy-link-btn ${copySuccess ? 'copied' : ''}`}

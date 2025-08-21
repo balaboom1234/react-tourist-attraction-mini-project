@@ -2,6 +2,13 @@
   width: 100%;
   max-width: 600px;
   margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.search-hint {
+  font-size: 14px;
+  color: #999;
+  margin-top: 5px;
 }
 
 .search-input {

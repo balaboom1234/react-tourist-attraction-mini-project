@@ -12,11 +12,25 @@ function App() {
   const fetchAttractions = async (keywords = "") => {
     setLoading(true);
     try {
-      const response = await fetch(
-        `http://localhost:4001/trips?keywords=${encodeURIComponent(keywords)}`
-      );
+      const url = `http://localhost:4001/trips?keywords=${encodeURIComponent(keywords)}`;
+      console.log("Fetching from:", url);
+      
+      const response = await fetch(url);
+      console.log("Response status:", response.status);
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      
       const data = await response.json();
-      setAttractions(data.data || []);
+      console.log("API Response:", data);
+      
+      if (data && data.data) {
+        setAttractions(data.data);
+      } else {
+        console.error("Invalid data format:", data);
+        setAttractions([]);
+      }
     } catch (error) {
       console.error("Error fetching attractions:", error);
       setAttractions([]);
